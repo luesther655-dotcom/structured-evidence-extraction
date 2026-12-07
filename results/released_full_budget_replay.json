@@ -1,0 +1,154 @@
+{
+  "sha256": "5f1cd605c68a8c5f1f0b6b1f2722c7072e3b2562879b4617fcb33f2cfc90f7f1",
+  "settings": {
+    "algorithm": "continuous",
+    "model": "Qwen3-30B-A3B-FP8",
+    "mode": "evidence",
+    "tensor_parallel": 1,
+    "max_context": 32768,
+    "max_output": 1600,
+    "batch_size": 250,
+    "max_concurrent_sequences": 32,
+    "gpu_memory_utilization": 0.9,
+    "prefix_cache": true,
+    "eager": false,
+    "compact_json": null,
+    "evidence_chars": null
+  },
+  "summary": {
+    "docs": 1000,
+    "valid": 1000,
+    "truncated_input": 0,
+    "length_stop": 0,
+    "mean_input": 2517.983,
+    "median_input": 2531.5,
+    "total_input": 2517983,
+    "total_output": 397050,
+    "validations": {
+      "invalid_evidence": 111,
+      "invalid_citations": 2724,
+      "orphaned_items": 82
+    }
+  },
+  "body_issues": {},
+  "batch_seconds": 177.50117897987366,
+  "reference_seconds": 177.50117897987366,
+  "throughput": 5.633765396642166,
+  "time_at_most_reference": true,
+  "all_outputs_valid": true,
+  "passes_full_checks": true,
+  "workers": [
+    {
+      "mode": "evidence",
+      "shard": 0,
+      "shards": 4,
+      "docs": 250,
+      "init_s": 39.44053137116134,
+      "read_s": 1.0849637668579817,
+      "run_s": 176.69499684870243,
+      "started_unix": 1796055610.259632,
+      "finished_unix": 1796055786.9546254,
+      "batches": [
+        {
+          "size": 250,
+          "prepare_s": 3.50004312582314,
+          "infer_s": 173.01907059922814
+        }
+      ],
+      "model": "Qwen3-30B-A3B-FP8",
+      "tensor_parallel": 1,
+      "max_context": 32768,
+      "max_output": 1600,
+      "gpu_memory_utilization": 0.9,
+      "batch_size": 250,
+      "eager": false,
+      "prefix_cache": true,
+      "max_concurrent_sequences": 32,
+      "algorithm": "continuous"
+    },
+    {
+      "mode": "evidence",
+      "shard": 1,
+      "shards": 4,
+      "docs": 250,
+      "init_s": 40.00874247774482,
+      "read_s": 1.089002763852477,
+      "run_s": 173.9965197481215,
+      "started_unix": 1796055610.9158292,
+      "finished_unix": 1796055784.9123485,
+      "batches": [
+        {
+          "size": 250,
+          "prepare_s": 3.582175897434354,
+          "infer_s": 170.25218059681356
+        }
+      ],
+      "model": "Qwen3-30B-A3B-FP8",
+      "tensor_parallel": 1,
+      "max_context": 32768,
+      "max_output": 1600,
+      "gpu_memory_utilization": 0.9,
+      "batch_size": 250,
+      "eager": false,
+      "prefix_cache": true,
+      "max_concurrent_sequences": 32,
+      "algorithm": "continuous"
+    },
+    {
+      "mode": "evidence",
+      "shard": 2,
+      "shards": 4,
+      "docs": 250,
+      "init_s": 39.610668612644076,
+      "read_s": 0.9918431211262941,
+      "run_s": 165.77139034494758,
+      "started_unix": 1796055611.3762546,
+      "finished_unix": 1796055777.147644,
+      "batches": [
+        {
+          "size": 250,
+          "prepare_s": 3.4085930101573467,
+          "infer_s": 162.19422271102667
+        }
+      ],
+      "model": "Qwen3-30B-A3B-FP8",
+      "tensor_parallel": 1,
+      "max_context": 32768,
+      "max_output": 1600,
+      "gpu_memory_utilization": 0.9,
+      "batch_size": 250,
+      "eager": false,
+      "prefix_cache": true,
+      "max_concurrent_sequences": 32,
+      "algorithm": "continuous"
+    },
+    {
+      "mode": "evidence",
+      "shard": 3,
+      "shards": 4,
+      "docs": 250,
+      "init_s": 37.60243286378682,
+      "read_s": 1.0671050641685724,
+      "run_s": 161.6686236988753,
+      "started_unix": 1796055609.4534464,
+      "finished_unix": 1796055771.122065,
+      "batches": [
+        {
+          "size": 250,
+          "prepare_s": 4.330993369221687,
+          "infer_s": 157.21582323126495
+        }
+      ],
+      "model": "Qwen3-30B-A3B-FP8",
+      "tensor_parallel": 1,
+      "max_context": 32768,
+      "max_output": 1600,
+      "gpu_memory_utilization": 0.9,
+      "batch_size": 250,
+      "eager": false,
+      "prefix_cache": true,
+      "max_concurrent_sequences": 32,
+      "algorithm": "continuous"
+    }
+  ]
+}

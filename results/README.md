@@ -26,3 +26,7 @@
 - 结果文件只含汇总统计与分组记录，不含论文正文或逐篇证据文本；
 - 逐篇输出（`evidence_*.jsonl`、`group_*.jsonl`）被 `.gitignore` 排除；
 - 复现命令见 `docs/REPRODUCE.md`。
+
+## released_full_budget_replay.json
+
+四卡全量运行的计时基线（JSON 摘要），供 `run_full_candidate.sh` / `check_full_budget.py` 的 `--baseline` 参数使用。包含 1,000 篇的四分片耗时、输入 token 统计与校验结果。
