@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+deps/
+
+# Data, corpora, model weights
+*.jsonl
+data/corpus/
+checkpoints/
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Run artifacts
+runs/
+*.log
+*.partial
+*.metrics.json
+full_continuous/
+round3_a/
+round3_b/
+
+# Office / reports
+*.pptx
+*.pdf
+*.zip
+~$*
+
+# OS
+.DS_Store
+Thumbs.db

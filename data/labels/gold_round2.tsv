@@ -1,0 +1,108 @@
+line	group	kind	status_or_item	name_pattern	paragraphs	source_citation
+1	fixed	status	ynnn			
+1	fixed	new	Household kitchen and personal CO measurements	\bCO\b|carbon monoxide	0,3,10,11	
+1	fixed	new	Household questionnaire data	questionnaire|survey data|survey response	12,17	Hartinger|^\D*28\D*$
+123	fixed	status	nyny			
+123	fixed	prior	2014--2016 Alaska geotagged Twitter posts	twitter|tweet	0,5,26,27,28	
+123	fixed	ai	Lexicon-based sentiment analysis	lexicon|sentiment analysis|SentiStrength	0,5,10	
+123	fixed	ai	Fuzzy Dempster--Shafer evidential fusion	dempster|fuzzy|evidential.*fusion	0,5,10	
+171	fixed	status	nynn			
+171	fixed	prior	Literature screening corpus	article|trial|screen|studies|literature|review	0,9,10	
+171	fixed	prior	13 PTSD intervention manuals	manual	0,7,11,12,13,14,15	
+225	fixed	status	nnnn			
+272	fixed	status	nynn			
+272	fixed	prior	DEMRE admission and enrolment records	DEMRE|national test|admission|matriculat	15,17	
+272	fixed	prior	FUAS financial aid records	FUAS|financial aid|fellowship	18	
+272	fixed	prior	University academic and dropout records	universit|academic|GPA|grade	15,19,20	
+389	fixed	status	nyny			
+389	fixed	prior	Motivational Interviewing Corpus	motivational interview|MISC	0,115,116	Atkins|Baer|^\D*(50|51)\D*$
+389	fixed	prior	Cognitive Behavioral Therapy Corpus	cognitive behavio|CBT|CTRS	0,117,118,119	Creed|^\D*12\D*$
+389	fixed	ai	Contextual BiLSTM for multi-label and multi-task behavior coding	bilstm|lstm|short.term memory|multi.label|multi.task	0,16,113,123	
+389	fixed	ai	TF-IDF linear classifier baseline	linear|TF.IDF|logistic	122	
+469	fixed	status	yyny			
+469	fixed	new	Participant surface EMG recordings for motion experiments	EMG|myo|electromyogra	0,22,39,41,43	
+469	fixed	prior	Ninapro public EMG recordings	ninapro	21,37,39,40,47	Atzori|^\D*34\D*$
+469	fixed	prior	CapgMyo public EMG recordings	capgmyo	21,39,40,47	Geng|^\D*35\D*$
+469	fixed	ai	Encoder--decoder temporal convolutional network	ED.TCN|encoder.decoder	0,8,9,10,11,29,35,47	
+469	fixed	ai	Temporal convolutional network baseline	\bTCN\b|temporal convolution	29,30,35,47	
+469	fixed	ai	LSTM baseline	\bLSTM\b|long short.term	30,31,35,47	
+469	fixed	ai	LDA baseline	\bLDA\b|linear discriminant	31,32,35,47	
+469	fixed	ai	SVM baseline	\bSVM\b|support vector	32,33,35,47	
+469	fixed	ai	Decision tree baseline	decision tree	31,32,33,34,35	
+469	fixed	ai	k-nearest-neighbor baseline	\bk.NN\b|nearest.neigh	32,33,34,35	
+469	fixed	ai	Artificial neural-network baseline	\bANN\b|artificial neural	35	
+625	fixed	status	nyny			
+625	fixed	prior	ADNI longitudinal MRI dataset and linked subject metadata	ADNI|alzheimer.*neuroimaging	14,28,29,30,49	
+625	fixed	ai	Temporally structured SVM with joint feature selection	SVM|support vector	14,16,17,23,26,39	
+740	fixed	status	ynny			
+740	fixed	new	pneuRIP pediatric thoracoabdominal respiratory traces	pneuRIP|plethysmogra|respiratory|recording|breathing	0,2,4,5,6,7	
+740	fixed	ai	Elastic-net supervised classifier	elastic.net	0,2,13,14	
+986	fixed	status	nyny			
+986	fixed	prior	Kaiser Permanente chart abstraction and EWS alert-time records	electronic|chart|health record|EWS|patient record	0,6,7,8,10	
+986	fixed	ai	Deployed ML-based early warning system using multivariable regression	early warning|\bEWS\b|Advance Alert|multivariable regression	0,3,4,6	
+43	random	status	nnnn			
+74	random	status	ynnn			
+74	random	new	Fish tissue microscopy and immunoreactivity observations	galanin|microscop|immunoreactiv|fish tissue|image	0,10,21,22	
+92	random	status	nynn			
+92	random	prior	Hep ART trial alcohol use and HCV care data	Hep ART|clinical trial|original trial|secondary analysis|alcohol	0,3,4	^\D*11\D*$
+106	random	status	ynnn			
+106	random	new	New animal vocal fold outcome and phonation recordings	vocal fold|rabbits?|phonation|histolog|vibration	0,6,7	
+152	random	status	nnnn			
+154	random	status	yynn			
+154	random	new	Hospitalists' web satisfaction survey	satisfaction|survey|hospitalists	0,13	
+154	random	prior	Hospital consultation and quality-improvement records	patient|consultation record|hospital data|length of stay|referral	0,9,11,14	
+161	random	status	nnnn			
+180	random	status	nynn			
+180	random	prior	Previously studied Swedish fitness and disability data	previous study|conscrip|disability|fitness.*data	2,4	^\D*3\D*$
+181	random	status	ynnn			
+181	random	new	Student self-report life quality questionnaire responses	survey|questionnaire|self.report|life quality	0,18,19	
+192	random	status	nynn			
+192	random	prior	CDC NHM&E HIV test and linkage records	NHM|CDC|test.*records?|linkage	4,5,8	
+210	random	status	nnnn			
+252	random	status	yynn			
+252	random	new	InCHIANTI serum biomarkers and clinical assessments	biomark|serum|blood|inflammatory|inchian	0,3,4,5,6	
+252	random	prior	Previously documented clinical diagnoses and medical records	medical record|physician diagnos|clinical record	6	
+256	random	status	nynn			
+256	random	prior	Archived animal-study bioluminescence scans and follow-up data	bioluminescen|LUC|BLI|retrospect|islet|scan	0,8	
+273	random	status	nynn			
+273	random	prior	Retrospective records from 13 clinical centres	clinical record|retrospect|fontan|pregnan|clinical data	0,6,7,8,23	
+334	random	status	nynn			
+334	random	prior	NEISS-Work occupational emergency department surveillance	NEISS|occupational|emergency department|surveillance	0,7,8,10	
+354	random	status	nynn			
+354	random	prior	Clinical chronology and routine diagnostic records from a single case	case|clinical|patient|medical record|marrow|count	1,2	
+498	random	status	ynnn			
+498	random	new	Experimental assay and compound characterization observations	assay|biologic|experiment|compound|activity|giardia	0	
+586	random	status	nnnn			
+605	random	status	yyyn			
+605	random	new	Sequencing and functional assay measurements	sequenc|assay|muta|experiment	4,6,14	
+605	random	prior	Archived salivary gland tumor samples	archiv|tumor|gland|histolog|specimen	12,13,14	
+605	random	prior	Reference protein structures from PDB	PDB|protein data bank|CHEK2	28	
+605	random	computed	Protein homology structure models	homolog|structure model|Swiss.model|predicted structure	6,28	
+657	random	status	nynn			
+657	random	prior	Tumor Registry demographics and oncologic records	registry|tumor|demographic	0,8	
+657	random	prior	Electronic records for clinical outcomes and measurements	electronic|medical record|osteoradionecrosis|lab	0,8,9	
+676	random	status	ynnn			
+676	random	new	Vascular cell culture repair measurements	cell culture|extracellular vesicle|elast|measurement|experiment	5,7,14	
+706	random	status	ynnn			
+706	random	new	Traffic-injury questionnaire data in Chinese students	survey|questionnaire|students?|self.report	0,10,11,12	
+721	random	status	ynyn			
+721	random	new	Cell assay and characterization measurements	cell culture|contractility|experimental|assay|spectr|characterization	0,4,29	
+721	random	computed	Theoretical molecular models and calculated ligand properties	theoretical|quantum|molecular|conform|calculat|binding	0,4,16,17	
+853	random	status	nynn			
+853	random	prior	County health rankings and demographic reports	county health|ranking|community survey|demographic	3,5,17	^\D*29\D*$
+853	random	prior	Lung cancer screening facility registry or listing	accredit|facility|facilities|screening registry	3,4,7	^\D*28\D*$
+904	random	status	yyyn			
+904	random	new	New microscopy and observations of esophageal innervation	innervation|microscop|nerve fibers|imag|gfp	0,8,10,11	
+904	random	prior	Esophageal tissues retained from earlier study	tissues?|previous study|esopha	5	^\D*21\D*$
+904	random	computed	Derived maps of innervation patterns	map|reconstruct|dense.*innervat	10,12	
+918	random	status	ynnn			
+918	random	new	Animal iron-status and cognition experiment observations	blood|hematocrit|experiment|animal|memory|neurocognitive	5,6	
+940	random	status	yynn			
+940	random	new	Stakeholder interviews and acceptability responses	interview|satisfaction|acceptability|outreach|reported	6,13	
+940	random	prior	Clinical contact and screening records reviewed during evaluation	clinical|record|chart|screen|evaluation data	13	
+968	random	status	nynn			
+968	random	prior	Eligible water-recreation epidemiological studies and effect estimates	studies|systematic review|effect estimate|literature	0,7,9,14,15	
+973	random	status	ynnn			
+973	random	new	Prospective adolescent intervention trial data	assessment|survey|substance|brief intervention|cohort	0,9,11,13,15	
+985	random	status	ynnn			
+985	random	new	2018 Atlanta Pride cross-sectional survey responses	survey|questionnaire|PrEP|Atlanta|participant	0,5,6	

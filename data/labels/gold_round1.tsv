@@ -1,0 +1,115 @@
+line	group	kind	status_or_item	name_pattern	paragraphs	source_citation
+1	fixed	status	ynnn			
+1	fixed	new	Household kitchen and personal CO measurements	\bCO\b|carbon monoxide	0,3,10,11	
+1	fixed	new	Household questionnaire data	questionnaire|survey data|survey response	12,17	Hartinger|^\D*28\D*$
+123	fixed	status	nyny			
+123	fixed	prior	2014--2016 Alaska geotagged Twitter posts	twitter|tweet	0,5,26,27,28	
+123	fixed	ai	Lexicon-based sentiment analysis	lexicon|sentiment analysis|SentiStrength	0,5,10	
+123	fixed	ai	Fuzzy Dempster--Shafer evidential fusion	dempster|fuzzy|evidential.*fusion	0,5,10	
+171	fixed	status	nynn			
+171	fixed	prior	Literature screening corpus	article|trial|screen|studies|literature|review	0,9,10	
+171	fixed	prior	13 PTSD intervention manuals	manual	0,7,11,12,13,14,15	
+225	fixed	status	nnnn			
+272	fixed	status	nynn			
+272	fixed	prior	DEMRE admission and enrolment records	DEMRE|national test|admission|matriculat	15,17	
+272	fixed	prior	FUAS financial aid records	FUAS|financial aid|fellowship	18	
+272	fixed	prior	University academic and dropout records	universit|academic|GPA|grade	15,19,20	
+389	fixed	status	nyny			
+389	fixed	prior	Motivational Interviewing Corpus	motivational interview|MISC	0,115,116	Atkins|Baer|^\D*(50|51)\D*$
+389	fixed	prior	Cognitive Behavioral Therapy Corpus	cognitive behavio|CBT|CTRS	0,117,118,119	Creed|^\D*12\D*$
+389	fixed	ai	Contextual BiLSTM for multi-label and multi-task behavior coding	bilstm|lstm|short.term memory|multi.label|multi.task	0,16,113,123	
+389	fixed	ai	TF-IDF linear classifier baseline	linear|TF.IDF|logistic	122	
+469	fixed	status	yyny			
+469	fixed	new	Participant surface EMG recordings for motion experiments	EMG|myo|electromyogra	0,22,39,41,43	
+469	fixed	prior	Ninapro public EMG recordings	ninapro	21,37,39,40,47	Atzori|^\D*34\D*$
+469	fixed	prior	CapgMyo public EMG recordings	capgmyo	21,39,40,47	Geng|^\D*35\D*$
+469	fixed	ai	Encoder--decoder temporal convolutional network	ED.TCN|encoder.decoder	0,8,9,10,11,29,35,47	
+469	fixed	ai	Temporal convolutional network baseline	\bTCN\b|temporal convolution	29,30,35,47	
+469	fixed	ai	LSTM baseline	\bLSTM\b|long short.term	30,31,35,47	
+469	fixed	ai	LDA baseline	\bLDA\b|linear discriminant	31,32,35,47	
+469	fixed	ai	SVM baseline	\bSVM\b|support vector	32,33,35,47	
+469	fixed	ai	Decision tree baseline	decision tree	31,32,33,34,35	
+469	fixed	ai	k-nearest-neighbor baseline	\bk.NN\b|nearest.neigh	32,33,34,35	
+469	fixed	ai	Artificial neural-network baseline	\bANN\b|artificial neural	35	
+625	fixed	status	nyny			
+625	fixed	prior	ADNI longitudinal MRI dataset and linked subject metadata	ADNI|alzheimer.*neuroimaging	14,28,29,30,49	
+625	fixed	ai	Temporally structured SVM with joint feature selection	SVM|support vector	14,16,17,23,26,39	
+740	fixed	status	ynny			
+740	fixed	new	pneuRIP pediatric thoracoabdominal respiratory traces	pneuRIP|plethysmogra|respiratory|recording|breathing	0,2,4,5,6,7	
+740	fixed	ai	Elastic-net supervised classifier	elastic.net	0,2,13,14	
+986	fixed	status	nyny			
+986	fixed	prior	Kaiser Permanente chart abstraction and EWS alert-time records	electronic|chart|health record|EWS|patient record	0,6,7,8,10	
+986	fixed	ai	Deployed ML-based early warning system using multivariable regression	early warning|\bEWS\b|Advance Alert|multivariable regression	0,3,4,6	
+3	random	status	nnnn			
+61	random	status	ynnn			
+61	random	new	Staff interviews	interview|staff	0,5,9,10,11	
+61	random	new	Resident focus groups	focus group	0,5,10,12	
+61	random	new	Property observations	observat|walkthrough	0,5,10	
+95	random	status	yynn			
+95	random	new	Mismatch-repair and genetic testing measurements	mismatch|MMR|immunohisto|microsatellite|genetic	0,1	
+95	random	prior	Colorectal cancer case registry	registry|clinic.*case|clinical records	0,1	
+104	random	status	nynn			
+104	random	prior	Routine HADS screening data	HADS|hospital anxiety|screening	0,5,6,8	
+104	random	prior	NHS Scotland Cancer Registry data	cancer registry|cancer characteristics	9	
+104	random	prior	National Records of Scotland mortality records	mortality|death|National Records of Scotland	10	
+146	random	status	nnnn			
+179	random	status	ynnn			
+179	random	new	Prospectively collected mother milk and infant saliva measures	milk|saliva|lactoferrin|cytomegalovirus	2,4,5,6,15	
+218	random	status	nnnn			
+249	random	status	nynn			
+249	random	prior	NHANES 1999 to 2004 public survey data	NHANES|National Health and Nutrition	0,4	
+317	random	status	nnnn			
+332	random	status	nynn			
+332	random	prior	Retrospective XDP examinations and quality-of-life survey records	XDP|parkinsonism|clinic|swallow|voice|QOL|retrospect	0,3,4,5	
+353	random	status	yynn			
+353	random	new	Repeated student surveys and intervention responses	survey|questionnaire|experimental|intervention|trust	0,30,35,36	
+353	random	prior	School registrar discipline and academic records	school record|registrar|disciplin|GPA	30,37	
+353	random	prior	National Student Clearinghouse enrollment data	clearinghouse|college enroll|\bNSC\b	30,38	
+371	random	status	ynnn			
+371	random	new	Experimental biocompatibility, barrier and expression measurements	biocompat|expression|barrier|liposom|experimental	0,18,31	
+621	random	status	yynn			
+621	random	new	Parents' discharge experience and care coordination survey data	discharge|parents|survey|QDTS|care coordination	0,15,21,22	
+621	random	prior	Electronic records for readmission follow-up	electronic record|readmission|medical record|chart	21,22	
+678	random	status	yynn			
+678	random	new	Repeated heart-failure outcomes collected during longitudinal follow-up	follow.up|rehospital|readmission|outcome|mortality	7,28,29	
+678	random	prior	Trivandrum Heart Failure Registry baseline cohort	THFR|Trivandrum|registry	2,4,6,29	
+688	random	status	ynnn			
+688	random	new	Qualitative pregnancy healthcare interviews	interview|healthcare experience	0,4,6,8,9	
+696	random	status	ynnn			
+696	random	new	Experimental child tests and parent reading observations	preschool|number knowledge|tests?|reading|parent.*logs?	0,22,28,30	
+702	random	status	ynyn			
+702	random	new	Experimental fluorescence spectra and microscopy observations	spectr|fluorescen|imaging|microscop|observat	0,3,6,7,8,9,11,14	
+702	random	computed	PALM super-resolution reconstructed images	PALM|reconstruct|super.resolution	9,14	
+703	random	status	ynnn			
+703	random	new	Cell experiment expression and secretion measurements	expression|secretion|cytokine|inflammatory|experimen	25,27,28	
+716	random	status	ynnn			
+716	random	new	Student interviews on the prevention curriculum	interview|perception|student	0,12,17,18	
+770	random	status	nynn			
+770	random	prior	United Network for Organ Sharing transplant records	\bUNOS\b|United Network for Organ Sharing|transplant.*files?	3	
+780	random	status	yynn			
+780	random	new	New diagnostic biopsy and staining observations	biopsy|staining|immunohistochem|synuclein	0,5,7,14,15	
+780	random	prior	Archived autopsy specimens from tissue banks	archiv|tissue bank|autopsy|Roche|Discovery	5	
+789	random	status	yyyn			
+789	random	new	Field surface-surveillance measurements	surface|swab|sample|environmental|RNA	0,3,4,5	
+789	random	new	Field observations of surface contacts and foot traffic	observat|touch|foot traffic	6	
+789	random	prior	Somerville municipal COVID-19 case records	case.*data|Somerville|\bCOVID.19 cases	7	
+789	random	prior	Published parameter data for quantitative risk assessment	published|risk.*parameters|parameter.*distribut|literature	10	
+789	random	computed	Modeled infection-risk estimates by sampled surface	risk|\bQMRA\b|model	0,10	
+808	random	status	nnnn			
+852	random	status	nynn			
+852	random	prior	Pre-existing public Super Bowl posts on Twitter	twitter|tweets?	0,13,32	
+890	random	status	nyyn			
+890	random	prior	General Social Survey panel data	General Social Survey|\bGSS\b	45,46	
+890	random	computed	Simulated age-period-cohort datasets	simulat|synthetic|data.generating	0,84,88,89,90	
+902	random	status	nynn			
+902	random	prior	Seattle active student travel surveys	travel survey|active.*travel|student travel|\bAST\b|\bSDEEL\b	18,19	
+902	random	prior	Built environment and street-network records in Seattle	built environment|land use|PSRC|SDOT|street|pedestrian.*plan	20,21,22	
+902	random	prior	Crime and crash records	crime|crash|traffic safety	20,22,23	
+902	random	prior	Washington OSPI school-level demographics	OSPI|demographic|student.*enrollment	24	
+923	random	status	nnnn			
+930	random	status	nyyn			
+930	random	prior	Protein structures from RCSB Protein Data Bank	RCSB|PDB|protein data bank	162,168	
+930	random	computed	Calculated protein electrostatic and solvation data	electrostatic|solvation|dielectric|computational|simulat	0,95,155,168,171	
+936	random	status	nnnn			
+952	random	status	ynnn			
+952	random	new	Prospectively collected vaccine-response and participant observations	serum|antibod|response|prospect|cohort|vaccine	0,7,8,10,16	

@@ -1,0 +1,95 @@
+line	group	kind	status_or_item	name_pattern	paragraphs	source_citation
+1	challenge	status	ynnn			
+1	challenge	new	Household kitchen and personal CO measurements	\bCO\b|carbon monoxide	0,3,10,11	
+1	challenge	new	Household questionnaire data	questionnaire|survey data|survey response	12,17	Hartinger|^\D*28\D*$
+17	random	status	nynn			
+17	random	prior	PTSD Clinical Team referral-tracking database	administrative database|referral database|PCT database	7,8	
+17	random	prior	VA patient chart and treatment records	medical record|clinical record|chart|health record	0,7,8,11	
+123	challenge	status	nyny			
+123	challenge	prior	2014--2016 Alaska geotagged Twitter posts	twitter|tweet	0,5,26,27,28	
+123	challenge	ai	Lexicon-based sentiment analysis	lexicon|sentiment analysis|SentiStrength	0,5,10	
+123	challenge	ai	Fuzzy Dempster--Shafer evidential fusion	dempster|fuzzy|evidential.*fusion	0,5,10	
+166	random	status	yyyn			
+166	random	new	New scan data and anatomical measurements	scan|histolog|volume|area measurement|anatomical	0,12,13,14	
+166	random	prior	University of Minnesota temporal bone collection	minnesota|archiv|temporal bone	0,5,6,8	
+166	random	computed	Amira 3D reconstructions	3.?D|three.dimensional|amira	0,11,13	
+171	challenge	status	nynn			
+171	challenge	prior	Literature screening corpus	article|trial|screen|studies|literature|review	0,9,10	
+171	challenge	prior	13 PTSD intervention manuals	manual	0,7,11,12,13,14,15	
+191	random	status	ynnn			
+191	random	new	Embryonic apoptosis and proliferation measurements	apoptosis|proliferation|caspase|H3P|immunofluorescence	0,42,43	
+225	challenge	status	nnnn			
+230	random	status	nynn			
+230	random	prior	Pediatric health center existing electronic medical records	medical record|health record|EMR|T1DM	0,5,6	
+272	challenge	status	nynn			
+272	challenge	prior	DEMRE admission and enrolment records	DEMRE|national test|admission|matriculat	15,17	
+272	challenge	prior	FUAS financial aid records	FUAS|financial aid|fellowship	18	
+272	challenge	prior	University academic and dropout records	universit|academic|GPA|grade	15,19,20	
+307	random	status	nynn			
+307	random	prior	US National Inpatient Sample discharge records	\bNIS\b|inpatient sample|HCUP	4,7,20	
+318	random	status	nynn			
+318	random	prior	PCORnet BP Track participating organizations' EHR data	PCORnet|health record|\bEHR\b|BP Track	0,4,5,9,10,11	
+328	random	status	ynnn			
+328	random	new	Confocal imaging of subcellular protein localization	confocal|microscop|fluorescen|partition|localiz	0,9,12,18	
+367	random	status	nynn			
+367	random	prior	Partners Research Patient Data Registry and linked electronic records	partners|registry|health record|medical record	3,4,5	
+378	random	status	nynn			
+378	random	prior	Parent trial baseline questionnaires and interviews	secondary|baseline|questionnaire|trial|\bSCID\b	0,7,20	Schmidt
+389	challenge	status	nyny			
+389	challenge	prior	Motivational Interviewing Corpus	motivational interview|MISC	0,115,116	Atkins|Baer|^\D*(50|51)\D*$
+389	challenge	prior	Cognitive Behavioral Therapy Corpus	cognitive behavio|CBT|CTRS	0,117,118,119	Creed|^\D*12\D*$
+389	challenge	ai	Contextual BiLSTM for multi-label and multi-task behavior coding	bilstm|lstm|short.term memory|multi.label|multi.task	0,16,113,123	
+389	challenge	ai	TF-IDF linear classifier baseline	linear|TF.IDF|logistic	122	
+402	random	status	ynyy			
+402	random	new	Pilot fMRI voxel data for face and word processing	\bfMRI\b|magnetic resonance|voxel	56	
+402	random	new	Behavior and ERP data from DD/CP and matched controls	ERP|event.related|dyslex|prosopagnos|discriminat	58,59,60	
+402	random	computed	Developmental neural-network simulations	simulat|network|connectionist|computational	37,39,40,41	
+402	random	ai	Artificial neural network for face and word lateralization	neural|connectionist|network	37,39,40,41	
+407	random	status	xxxx			
+444	random	status	nyyn			
+444	random	prior	NIEHS DrugMatrix liver microarray and histopathology data	DrugMatrix|NIEHS|Affymetrix	0,6,7,8	Svoboda
+444	random	prior	Biological pathway reference collections	KEGG|bioplanet|pathway|Ingenuity|DAVID	0,13,16,17	Huang
+444	random	computed	Differentially expressed gene list and fold-change data	DEG|expressed gene|fold.change	0,7,14,15,16	
+469	challenge	status	yyny			
+469	challenge	new	Participant surface EMG recordings for motion experiments	EMG|myo|electromyogra	0,22,39,41,43	
+469	challenge	prior	Ninapro public EMG recordings	ninapro	21,37,39,40,47	Atzori|^\D*34\D*$
+469	challenge	prior	CapgMyo public EMG recordings	capgmyo	21,39,40,47	Geng|^\D*35\D*$
+469	challenge	ai	Encoder--decoder temporal convolutional network	ED.TCN|encoder.decoder	0,8,9,10,11,29,35,47	
+469	challenge	ai	Temporal convolutional network baseline	\bTCN\b|temporal convolution	29,30,35,47	
+469	challenge	ai	LSTM baseline	\bLSTM\b|long short.term	30,31,35,47	
+469	challenge	ai	LDA baseline	\bLDA\b|linear discriminant	31,32,35,47	
+469	challenge	ai	SVM baseline	\bSVM\b|support vector	32,33,35,47	
+469	challenge	ai	Decision tree baseline	decision tree	31,32,33,34,35	
+469	challenge	ai	k-nearest-neighbor baseline	\bk.NN\b|nearest.neigh	32,33,34,35	
+469	challenge	ai	Artificial neural-network baseline	\bANN\b|artificial neural	35	
+491	random	status	nnnn			
+556	random	status	ynnn			
+556	random	new	Field-recorded intersection inventory	intersection|crosswalk|infrastructure|inventory	17,18,19	
+556	random	new	Participant crossing performance observations	crossing|participant|performance|behavio	13,21,22,23	
+579	random	status	nyyn			
+579	random	prior	Chen et al. Sherlock fMRI dataset	sherlock|fMRI|Chen	115,116,117	Chen
+579	random	computed	Simulated multivariate normal graphical-model data	simulat|synthetic|gaussian|normal|precision matrix	103,104,105,106,107	
+625	challenge	status	nyny			
+625	challenge	prior	ADNI longitudinal MRI dataset and linked subject metadata	ADNI|alzheimer.*neuroimaging	14,28,29,30,49	
+625	challenge	ai	Temporally structured SVM with joint feature selection	SVM|support vector	14,16,17,23,26,39	
+705	random	status	yynn			
+705	random	new	Adolescent screening questionnaires and follow-up interviews	questionnaire|screen|interview|self.report	0,18,19,20,23	
+705	random	prior	School administrative dropout records	school records|administrative|attendance records|school dropout	19,22	
+740	challenge	status	ynny			
+740	challenge	new	pneuRIP pediatric thoracoabdominal respiratory traces	pneuRIP|plethysmogra|respiratory|recording|breathing	0,2,4,5,6,7	
+740	challenge	ai	Elastic-net supervised classifier	elastic.net	0,2,13,14	
+748	random	status	nynn			
+748	random	prior	Parent drowning prevention study's child reports and dollhouse behavior data	larger study|baseline|assessment|dollhouse|self.report|child|drowning	0,6,7	Shen|^\D*12\D*$
+787	random	status	nynn			
+787	random	prior	Clinical outcomes from Translational Data Warehouse and Epic	translational data warehouse|epic|health record|clinical data warehouse|patient data	0,8	
+801	random	status	nynn			
+801	random	prior	Chongqing CDC surveillance surveys and serostatus records	surveillance|Chongqing|survey|CDC	0,3,5,6,7	
+864	random	status	ynnn			
+864	random	new	Prospective 8-year speech language and motor assessments	speech|language|follow.up|motor|developmental|assessment	0,9,12,15,16,18	
+869	random	status	ynnn			
+869	random	new	Longitudinal primary-caregiver interview estimates	caregiver|language exposure|interview|parent.report	0,13,15	
+986	challenge	status	nyny			
+986	challenge	prior	Kaiser Permanente chart abstraction and EWS alert-time records	electronic|chart|health record|EWS|patient record	0,6,7,8,10	
+986	challenge	ai	Deployed ML-based early warning system using multivariable regression	early warning|\bEWS\b|Advance Alert|multivariable regression	0,3,4,6	
+995	random	status	nynn			
+995	random	prior	2016 Medicare Current Beneficiary Survey Public Use File	medicare current beneficiary survey|MCBS	0,9,11	MCBS

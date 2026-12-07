@@ -1,0 +1,101 @@
+line	status	new	prior	computed	ai
+5	ynnn	0			
+16	nynn		0,4		
+18	ynnn	1			
+28	nyyn		67,68	63,109	
+34	nnnn				
+41	nyyn		13,28,38	0,28	
+49	nnnn				
+60	nnnn				
+64	ynnn	0			
+70	ynyn	0,8,14		17	
+84	nnnn				
+98	nynn		0		
+126	ynnn	0,11			
+129	ynnn	0			
+130	yynn	7,8,9,16	13,14,18		
+133	ynnn	0			
+160	ynnn	21			
+175	nynn		5,6,9		
+182	nynn		0,12		
+187	ynnn	0			
+197	ynnn	6,17			
+203	nynn		0,5,6		
+209	ynnn	0,10			
+220	ynnn	26			
+233	nnnn				
+244	nnnn				
+246	nynn		0,7		
+265	nynn		0,2,3,8		
+284	nnnn				
+286	ynnn	0,15			
+292	ynnn	0,9			
+325	ynnn	0,21			
+356	ynnn	0			
+362	nynn		0,4,17		
+365	nyyy		6,7,8	4,8,11	8
+368	ynnn	0,14			
+369	nynn		9,42		
+374	ynnn	0,7			
+375	nynn		0,32		
+381	nnnn				
+383	ynnn	0,4			
+390	nynn		2,5,6		
+392	ynnn	0			
+396	nnnn				
+405	nynn		45		
+416	nynn		0,14		
+417	ynnn	0,4			
+425	nnnn				
+433	ynnn	0			
+445	nynn		19,34		
+456	nyyn		0,2	0	
+501	yynn	0,8	8		
+519	ynnn	0			
+526	ynnn	0			
+541	ynnn	0			
+559	ynnn	0,9,10,18			
+560	nyyn		50,53,56	12,39,40,41	
+570	nynn		0,14		
+571	ynnn	0,12			
+577	nynn		0,20		
+578	ynnn	0,13			
+580	nnnn				
+593	yynn	0,8	8		
+594	nynn		17		
+595	ynnn	0,8			
+619	nnnn				
+639	nnnn				
+662	nynn		56		
+665	ynnn	10,17			
+668	nynn		0,6,8,9		
+674	nynn		0,8		
+693	yyyn	0	15	15,38	
+694	ynnn	0,13			
+709	nnnn				
+713	nnnn				
+754	nnnn				
+762	ynnn	0,10			
+771	ynnn	0			
+786	nnnn				
+788	nynn		17		
+804	yyyn	4,6	6	6,9	
+829	ynnn	0			
+832	nynn		0,14		
+856	ynnn	0,13			
+857	yynn	0	0,5		
+872	nnnn				
+878	ynnn	0,5			
+881	nynn		5,8,14		
+882	ynnn	0,6			
+897	yynn	0,14	0,9		
+914	nnnn				
+915	ynny	0,20			0,18,22
+920	nnnn				
+927	nynn		10,33,49		
+928	yynn	0	0		
+951	nnnn				
+957	nynn		0,7		
+967	nnnn				
+970	ynnn	0,15			
+993	ynnn	0			

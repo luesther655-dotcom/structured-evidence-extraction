@@ -1,0 +1,18 @@
+# Core inference stack
+# The experiments used vLLM 0.19.1, Transformers 4.56.1, PyTorch 2.8.0.
+# Use the versions that match your CUDA driver; lower bounds are intentionally loose.
+torch>=2.1
+transformers>=4.40
+vllm>=0.6.0
+sentencepiece
+huggingface_hub
+
+# Data / scoring / adapter training
+numpy
+scipy
+scikit-learn
+peft
+
+# Optional (only needed if you restore the report/PPT builders)
+# matplotlib
+# python-pptx
